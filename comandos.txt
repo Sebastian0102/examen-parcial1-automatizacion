@@ -1,0 +1,5 @@
+1. git init: Inicializa un nuevo repositorio Git local en el directorio actual.
+2. git clone: Crea una copia local de un repositorio remoto ya existente.
+3. git status: Muestra el estado actual del directorio de trabajo y del área de preparación (staging area).
+4. git add: Añade los cambios de los archivos al área de preparación para el próximo commit.
+5. git commit: Registra una captura de los cambios guardados en el área de preparación en el historial de versiones.
